@@ -10,6 +10,18 @@ on:
       issue_number:
         description: 'Number of the issue to reproduce'
         required: true
+      source_owner:
+        description: 'Owner of the source issue (for GitHub comment routing)'
+        required: false
+      source_repo:
+        description: 'Repository of the source issue'
+        required: false
+      source_issue_number:
+        description: 'Number of the source issue'
+        required: false
+      issue_key:
+        description: 'Session key of the test website (for website routing)'
+        required: false
 
 jobs:
   reproduce:
